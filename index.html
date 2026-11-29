@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>لعبة ابراهيم العالمي</title>
-<script>addEventListener('load',function(){window.shoot2=function(tx,ty,curve){
+<script>addEventListener('load',function(){let A;fetch('https://api.github.com/repos/mazakra-eg/game/contents/').then(r=>r.json()).then(l=>{const f=l.find(x=>/\.mp3$/i.test(x.name));if(f){A=new Audio(f.download_url);A.preload='auto'}}).catch(()=>{});const ob=window.big;window.big=function(t,c){try{if(A&&/جوو+ن!|صديتها/.test(t)){A.currentTime=0;A.play().catch(()=>{})}}catch(e){}return ob.apply(this,arguments)}});</script><script>addEventListener('load',function(){window.shoot2=function(tx,ty,curve){
 sKick();
 const T=.75;let t=0;const L=level;
 const pred=Math.min(.9,.05+L*.03);
